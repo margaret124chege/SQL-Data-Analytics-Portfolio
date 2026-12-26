@@ -63,9 +63,10 @@ and sales trends to answer common business questions.
 
 ### SQL File
 
-The complete SQL analysis is available in:
 
-`AdventureWorks_Sales_Analysis.sql`
+The complete SQL analysis, including queries and business insights, is available below:
+
+[View Complete SQL Project](./AdventureWorks_Sales_Analysis.sql)
 
 ## About Me
 
